@@ -1,0 +1,122 @@
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #222;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 28px; letter-spacing: 2px; }
+    header p { font-size: 13px; color: #aaa; margin-top: 4px; }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #222;
+      border-left: 4px solid #222;
+      padding-left: 10px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .card-img {
+      width: 100%;
+      height: 200px;
+      background-color: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      color: #999;
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-body { padding: 14px; }
+
+    .card-brand {
+      font-size: 11px;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card-name {
+      font-size: 15px;
+      font-weight: bold;
+      margin: 4px 0 8px;
+      color: #222;
+    }
+
+    .card-price { font-size: 16px; font-weight: bold; color: #222; }
+    .card-price span { font-size: 12px; font-weight: normal; color: #999; }
+
+    .card-stock {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    .in-stock { background-color: #e6f4ea; color: #2e7d32; }
+    .out-of-stock { background-color: #fdecea; color: #c62828; }
+
+    .card-desc {
+      font-size: 12px;
+      color: #777;
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .card-colors {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .color-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid #ccc;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #aaa;
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+    }

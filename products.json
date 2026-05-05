@@ -1,0 +1,137 @@
+[
+    {
+        "id":1,
+        "name":"Box Canvas",
+        "brand":"Astore",
+        "price":2000,
+        "currency":"ZAR",
+        "instock":true,
+        "images":[
+        "images/p1v1.webp"
+        ],
+         "variants": [
+    {
+      "color": "White",
+      "size": "Large",
+      "image": "images/p1v1.webp"
+    },
+    {
+      "color": "Beige",
+      "size": "Small",
+      "image": "images/p1v2.webp"
+    },
+    {
+      "color": "Brown",
+      "size": "Medium",
+      "image": "images/p1v3.webp"
+    }
+  ],
+        "description":"Elegant Canvas handbag for daily use."
+    },
+    {
+        "id":2,
+        "name":"Buckle Set of 3 Bag",
+        "brand":"Astore",
+        "price":1999,
+        "currency":"ZAR",
+        "instock":true,
+        "images":[
+        "images/p2v1.webp"
+        ],
+        "variants": [
+    {
+      "color": "White",
+      "size": "Medium",
+      "image": "images/p2v1.webp"
+    },
+    {
+      "color": "Black",
+      "size": "Large",
+      "image": "images/p2v2.webp"
+    },
+    {
+      "color": "Brown",
+      "size": "Small",
+      "image": "images/p2v3.webp"
+    },
+    {
+      "color": "Emerald",
+      "size": "Medium",
+      "image": "images/p2v4.webp"
+    }
+  ],
+        "description":"Buckle of 3 bags for office ladies."
+    },
+    {
+        "id":3,
+        "name":"Elara Tote bag",
+        "brand":"Astore",
+        "price":1999,
+        "currency":"ZAR",
+        "instock":true,
+        "images":[
+        "images/p3v1.webp"
+        ],
+        "variants": [
+    {
+      "color": "Black",
+      "size": "Medium",
+      "image": "images/p3v1.webp"
+    },
+    {
+      "color": "Brown",
+      "size": "Large",
+      "image": "images/p3v2.webp"
+    }
+  ],
+        "description":"Elara Tote bag use for everyday normal use."
+    },
+    {
+        "id":4,
+        "name":"Bag set",
+        "brand":"Astore",
+        "price":2250,
+        "currency":"ZAR",
+        "instock":true,
+        "images":[
+        "images/p4v1.webp"
+        ],
+        "variants": [
+    {
+      "color": "Black",
+      "size": "Medium",
+      "image": "images/p4v1.webp"
+    },
+    {
+      "color": "Brown",
+      "size": "Small",
+      "image": "images/p4v2.webp"
+    }
+  ],
+        "description":"Bag set which can include everything inside it."
+    },
+    {
+        "id":5,
+        "name":"Riviera Stripe Bag",
+        "brand":"Astore",
+        "price":1799,
+        "currency":"ZAR",
+        "instock":true,
+        "images":[
+        "images/p5v1.webp"
+        ],
+        "variants": [
+    {
+      "color": "Black",
+      "size": "Medium",
+      "image": "images/p5v1.webp"
+    },
+    {
+      "color": "Maroon",
+      "size": "Small",
+      "image": "images/p5v2.webp"
+    }
+  ],
+        "description":"Original Riviera Stripe bag for a casual look."
+    }
+]
